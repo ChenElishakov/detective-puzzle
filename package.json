@@ -1,9 +1,0 @@
-{
-  "name": "detective-puzzle",
-  "version": "0.1.0",
-  "private": true,
-  "description": "משחק חידות בלשי: מי הרוצח?",
-  "scripts": {
-    "test": "node tests/canPlace.test.js"
-  }
-}
